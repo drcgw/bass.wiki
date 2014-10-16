@@ -1,21 +1,4 @@
-
-##Assumptions
-
-This notebook assumes that your data is a text file (.txt) with two columns of data that are tab separated. It cannot currently handle other file types. 
-
-__advanced option__To change the delimiter, you can search for the line of code 
-`time, data = np.loadtxt(load_path, delimiter="\t", usecols=(0,1),  unpack=True)`
-and change your delimiter to one of your choosing.
-
-This notebook assumes that the units for time are in seconds and that the first 0.1 seconds of data are 'clean' baseline data. 
-
-this notebook assumes that there are NO artifacts (that all events are real and subject to detection). If there are events, then you will need to clip your data in another program and run each clip separately.
-
-You want to name all of your files with the 'Sample Name' in the file name, in a folder called 'Sample Name'. This is not currently customizable.
-
-# Protocol
-
-follow the steps in order to analyze your data. 
+Follow the steps in order to analyze your data. 
 
 1. Open ipython notebook: 
 
@@ -28,3 +11,42 @@ follow the steps in order to analyze your data.
 	d. do not launch from Canopy! 
 
 	e. Navigate through your folder tree to where you have saved the SWAN.ipynb file. Click on it to open it.
+
+2. To run code blocks, click on the block then press the play button at the top of the page OR hit `Shift + Enter`. Blocks of code are identified here by the header above them. There are also helpful boxes that contain instructions imbedded in the notebook.
+
+3. Initalize
+	
+	a. Run this block of code. It only needs to be run once at the beginning of each session.
+
+4. Begin User Input
+
+	a. Run this block of code.
+
+	b. Enter the full file path for the location of the data. This should start with a `/` and end with `.txt`
+
+	c. Enter the full file path for the root folder of where all of your files will be saved. This should start with a `/`, but NOT end with one.
+
+	d. Enter the Sample Name. This will be used to create a new folder (if one does not exist) where all of the outputs will be saved. All output files will also contain this handle as part of their file name.
+
+	e. Enter the sampling rate in seconds/frame. Ex: 4k is 0.00025, 5k is 0.0002. if your data looks misaligned later (after peak detection), this number may be incorrect.
+
+	f. When the data is loaded, the notebook will print `Sample SAMPLE_NAME is ###.## seconds long`
+
+5. Graph Data
+
+	a. Run this block of code. This will launch a pop-up window with a plot of your raw data. You can save this plot by clicking on the save icon. You can also pan and zoom.
+
+6. Transform and Shift Data
+
+	a. Run this block of code. You will be prompted to Enter values for different transformation and filtering settings. Choose which of these is right for your dataset. 
+
+	b. Linear Fit. Enter `True` or `False` to use this function.
+
+		i. If you data has a gradual, linear slope, use this to flatten your data. Ex) photobleaching from fluorescence microscopy.
+		ii. **SAMPLE PICTURE**
+
+	c. Butterworth BandPass Filter. Enter values for the lowcut, highcut, and polynomial order seperated by commas. if you don't want to use this filter, enter `none`
+
+		i. If you data has a consistent noise use this to filter your data. Ex) **EXAMPLE**.
+		ii. **SAMPLE PICTURE**
+
