@@ -1,10 +1,3 @@
-##Requirements
-
-Enthought distribution of Canopy installed : https://www.enthought.com/products/canopy/
-
-**or** 
-
-python with scipy, numpy, time, matplotlib, pandas, and datetime modules. 
 
 ##Optional modules
 
