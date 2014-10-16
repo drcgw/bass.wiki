@@ -1,4 +1,4 @@
-Follow the steps in order to analyze your data. 
+Follow the steps in order to analyze your data. Check out [Requirements](https://github.com/aedobyns/SWAN/wiki/Requirements) to make sure your system can run this notebook.
 
 #Open ipython notebook: 
 
