@@ -12,13 +12,17 @@ Follow the steps in order to analyze your data.
 
 	e. Navigate through your folder tree to where you have saved the SWAN.ipynb file. Click on it to open it.
 
+# Welcome to SWAN
+
 2. To run code blocks, click on the block then press the play button at the top of the page OR hit `Shift + Enter`. Blocks of code are identified here by the header above them. There are also helpful boxes that contain instructions imbedded in the notebook.
+
 
 3. Initalize
 	
 	a. Run this block of code. It only needs to be run once at the beginning of each session.
 
-4. Begin User Input
+# Begin User Input
+4. Load
 
 	a. Run this block of code.
 
@@ -36,7 +40,9 @@ Follow the steps in order to analyze your data.
 
 	a. Run this block of code. This will launch a pop-up window with a plot of your raw data. You can save this plot by clicking on the save icon. You can also pan and zoom.
 
-6. Transform and Shift Data
+#Transform and Shift Data
+
+6. Enter your settings for data transformation
 
 	a. Run this block of code. You will be prompted to Enter values for different transformation and filtering settings. Choose which of these is right for your dataset. 
 
@@ -45,8 +51,88 @@ Follow the steps in order to analyze your data.
 		i. If you data has a gradual, linear slope, use this to flatten your data. Ex) photobleaching from fluorescence microscopy.
 		ii. **SAMPLE PICTURE**
 
-	c. Butterworth BandPass Filter. Enter values for the lowcut, highcut, and polynomial order seperated by commas. if you don't want to use this filter, enter `none`
+	c. Butterworth BandPass Filter. Enter values for the lowcut, highcut, and polynomial order seperated by commas. if you don't want to use this filter, enter `none`.
 
-		i. If you data has a consistent noise use this to filter your data. Ex) **EXAMPLE**.
+		i. If you data has a consistent noise use this to filter your data. Ex) `30, 50, 4`.
 		ii. **SAMPLE PICTURE**
 
+	d. Absolute Value. Enter `True` or `False` to use this function. If you are using the Savitsky-Golay Filter, then you **must** use this function.
+
+	e. Savitsky-Golay Filter. Enter values for the window size and polynomial order seperated by commas. If you don't want to use this filter, enter `none`. Window size must be odd. Polynomial order must be greater than 3. Absolute Value must have been `True`.
+
+		i. This filter smooths out data while still preserving events/peaks. Ex) `301, 4`.
+		ii. **SAMPLE PICTURE**
+
+	f. You can rerun this block of code as many times as you need as you adjust your settings. 
+
+7. Run data transformation
+
+	a. Run this block of code. This will launch a pop-up window with a plot of your transformed data. You can save this plot by clicking on the save icon. You can also pan and zoom.
+
+	b. If you aren't satisfied with how your data looks, return to the Enter Settings block and change your parameters.
+
+#Event Detection
+
+8. Peaks
+
+	a. Run this block of code. It will prompt you to enter a `delta` value between a given range (based on your dataset). 
+
+	b. This will also launch a pop-up window with a plot of your data with the peaks over-layed as green triangles. Once you close the plot, a summary table will print.
+
+	c. If too many peaks are detected, rerun block with a bigger `delta`.
+
+	d. If too few peaks are detected, rerun block with a smaller `delta`.
+
+	e. If the green markers are not aligned with the wave, then the sample rate is probably not correct. Try reloading data with the correct sample rate. 
+
+		i. Advanced Users: in the free box at the end of the notebook, run `time[1]-time[0]` to check sampling rate. 
+
+9. Bursts
+
+	a. Run this block of code. It will prompt you to enter a `threshold percent` value between a given range (based on your dataset). Ex) 1.0 is 100% of baseline
+
+	b. Enter the `minimum inter-event interval` in seconds. This value is the minimum distance two events can be from eachother. if two events are closer together than this limit, then they are combined into one event.
+
+	c. This will automatically launch a plot of the results: burst start will be in yellow and burst end will be in magenta. the red horizontal line is the threshold set using `threshold percent`. The black horizontal line is the baseline value (See [Assumptions](https://github.com/aedobyns/SWAN/wiki/Assumptions) for more on this). Use this to adjust either setting to better detect event boundaries. You can save this plot using the save icon. Once you close the plot, a summary table will print.
+
+	d. If the markers are not aligned with the wave, then the sample rate is probably not correct. Try reloading data with the correct sample rate. 
+
+		i. Advanced Users: in the free box at the end of the notebook, run `time[1]-time[0]` to check sampling rate. 
+
+10. Burst Area
+
+	a. Run this block of code. It will take some time, since it is performing integrations.
+
+	a. Skip this step if you are in a hurry or don't need this value.
+
+#Save all files and settings
+
+11. Save
+
+	a. Run this block of code. This will save all Results Tables, Results Summary Tables, gHRV compatible results files, and Settings. 
+
+	b. If you change settings and rerun your data, all files will be saved over EXCEPT Settings. The Settings file serves as your record of each 'run' of the data you do. it is labeled with the datetime stamp of when you saved the files.
+
+#Results Plots
+
+12. Poincare plots
+
+	a. Run both or either blocks of code to see the poincare plots of `Total Cycle Time` or `R-R intervals`.
+
+	b. Plots can be saved using the save icon in the plot pop-up.
+
+	c. SD1 and SD2 are printed in the notebook. Note: these values are not saved in any data tables.
+
+	c. Advanced Users: Any result can be run using this function. Simply call the name of the column from the `results_bursts` or `results_peaks` dataframes.
+
+13. Line plots
+
+	a. Run this block of code to generate a two panel graph of the raw wave and analyzed wave. the first 10 seconds are the automatic settings. You can pan and zoom as needed.
+
+	b. Plots can be saved using the save icon in the plot pop-up.
+
+#Advanced User option
+
+1. This section contains beta version of function calls not yet incorporated with pretty wrappers. Use at your own risk and peril. 
+
+2. All things here require those [Optional Components](https://github.com/aedobyns/SWAN/wiki/Optional-Components)
