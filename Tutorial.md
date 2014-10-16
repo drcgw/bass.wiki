@@ -1,10 +1,4 @@
 
-##Optional modules
-
-pyEEG: http://pyeeg.sourceforge.net/
-
-gHRV: http://milegroup.github.io/ghrv/index.html
-
 ##Assumptions
 
 This notebook assumes that your data is a text file (.txt) with two columns of data that are tab separated. It cannot currently handle other file types. 
