@@ -1,135 +1,138 @@
 Follow the steps in order to analyze your data. 
 
-1. Open ipython notebook: 
+#Open ipython notebook: 
 
-	a. Open a terminal window.
+1. Open a terminal window.
 
-	b. Type `ipython notebook` then press `Enter`
+2. Type `ipython notebook` then press `Enter`
 
-	c. the notebook should launch automatically in a web browser window. make sure that the window is not internet explorer (chrome is ideal). if the page doesn’t load, look for the line in the terminal window that reads: `The IPython Notebook is running at: http://###.#.#.#:8888/‘`. You can copy and paste the address into the address bar of your web browser.
+3. the notebook should launch automatically in a web browser window. make sure that the window is not internet explorer (chrome is ideal). if the page doesn’t load, look for the line in the terminal window that reads: `The IPython Notebook is running at: http://###.#.#.#:8888/‘`. You can copy and paste the address into the address bar of your web browser.
 
-	d. do not launch from Canopy! 
+4. do not launch from Canopy! 
 
-	e. Navigate through your folder tree to where you have saved the SWAN.ipynb file. Click on it to open it.
+5. Navigate through your folder tree to where you have saved the SWAN.ipynb file. Click on it to open it.
 
-# Welcome to SWAN
+#Welcome to SWAN
 
-2. To run code blocks, click on the block then press the play button at the top of the page OR hit `Shift + Enter`. Blocks of code are identified here by the header above them. There are also helpful boxes that contain instructions imbedded in the notebook.
+To run code blocks, click on the block then press the play button at the top of the page OR hit `Shift + Enter`. Blocks of code are identified here by the header above them. There are also helpful boxes that contain instructions imbedded in the notebook.
 
 
-3. Initalize
+##Initalize
 	
-	a. Run this block of code. It only needs to be run once at the beginning of each session.
+1. Run this block of code. It only needs to be run once at the beginning of each session.
 
 # Begin User Input
-4. Load
+##Load
 
-	a. Run this block of code.
+1. Run this block of code.
 
-	b. Enter the full file path for the location of the data. This should start with a `/` and end with `.txt`
+2. Enter the full file path for the location of the data. This should start with a `/` and end with `.txt`
 
-	c. Enter the full file path for the root folder of where all of your files will be saved. This should start with a `/`, but NOT end with one.
+3. Enter the full file path for the root folder of where all of your files will be saved. This should start with a `/`, but NOT end with one.
 
-	d. Enter the Sample Name. This will be used to create a new folder (if one does not exist) where all of the outputs will be saved. All output files will also contain this handle as part of their file name.
+4. Enter the Sample Name. This will be used to create a new folder (if one does not exist) where all of the outputs will be saved. All output files will also contain this handle as part of their file name.
 
-	e. Enter the sampling rate in seconds/frame. Ex: 4k is 0.00025, 5k is 0.0002. if your data looks misaligned later (after peak detection), this number may be incorrect.
+5. Enter the sampling rate in seconds/frame. Ex: 4k is 0.00025, 5k is 0.0002. if your data looks misaligned later (after peak detection), this number may be incorrect.
 
-	f. When the data is loaded, the notebook will print `Sample SAMPLE_NAME is ###.## seconds long`
+6. When the data is loaded, the notebook will print `Sample SAMPLE_NAME is ###.## seconds long`
 
-5. Graph Data
+##Graph Data
 
-	a. Run this block of code. This will launch a pop-up window with a plot of your raw data. You can save this plot by clicking on the save icon. You can also pan and zoom.
+1. Run this block of code. This will launch a pop-up window with a plot of your raw data. You can save this plot by clicking on the save icon. You can also pan and zoom.
 
 #Transform and Shift Data
 
-6. Enter your settings for data transformation
+##Enter your settings for data transformation
 
-	a. Run this block of code. You will be prompted to Enter values for different transformation and filtering settings. Choose which of these is right for your dataset. 
+1. Run this block of code. You will be prompted to Enter values for different transformation and filtering settings. Choose which of these is right for your dataset. 
 
-	b. Linear Fit. Enter `True` or `False` to use this function.
+2. Linear Fit. Enter `True` or `False` to use this function.
 
-		i. If you data has a gradual, linear slope, use this to flatten your data. Ex) photobleaching from fluorescence microscopy.
-		ii. **SAMPLE PICTURE**
+	a. If you data has a gradual, linear slope, use this to flatten your data. Ex) photobleaching from fluorescence microscopy.
+	
+	b. **SAMPLE PICTURE**
 
-	c. Butterworth BandPass Filter. Enter values for the lowcut, highcut, and polynomial order seperated by commas. if you don't want to use this filter, enter `none`.
+3. Butterworth BandPass Filter. Enter values for the lowcut, highcut, and polynomial order seperated by commas. if you don't want to use this filter, enter `none`.
 
-		i. If you data has a consistent noise use this to filter your data. Ex) `30, 50, 4`.
-		ii. **SAMPLE PICTURE**
+	a. If you data has a consistent noise use this to filter your data. Ex) `30, 50, 4`.
 
-	d. Absolute Value. Enter `True` or `False` to use this function. If you are using the Savitsky-Golay Filter, then you **must** use this function.
+	b. **SAMPLE PICTURE**
 
-	e. Savitsky-Golay Filter. Enter values for the window size and polynomial order seperated by commas. If you don't want to use this filter, enter `none`. Window size must be odd. Polynomial order must be greater than 3. Absolute Value must have been `True`.
+4. Absolute Value. Enter `True` or `False` to use this function. If you are using the Savitsky-Golay Filter, then you **must** use this function.
 
-		i. This filter smooths out data while still preserving events/peaks. Ex) `301, 4`.
-		ii. **SAMPLE PICTURE**
+5. Savitsky-Golay Filter. Enter values for the window size and polynomial order seperated by commas. If you don't want to use this filter, enter `none`. Window size must be odd. Polynomial order must be greater than 3. Absolute Value must have been `True`.
 
-	f. You can rerun this block of code as many times as you need as you adjust your settings. 
+	a. This filter smooths out data while still preserving events/peaks. Ex) `301, 4`.
 
-7. Run data transformation
+	b. **SAMPLE PICTURE**
 
-	a. Run this block of code. This will launch a pop-up window with a plot of your transformed data. You can save this plot by clicking on the save icon. You can also pan and zoom.
+6. You can rerun this block of code as many times as you need as you adjust your settings. 
 
-	b. If you aren't satisfied with how your data looks, return to the Enter Settings block and change your parameters.
+##Run data transformation
+
+1. Run this block of code. This will launch a pop-up window with a plot of your transformed data. You can save this plot by clicking on the save icon. You can also pan and zoom.
+
+2. If you aren't satisfied with how your data looks, return to the Enter Settings block and change your parameters.
 
 #Event Detection
 
-8. Peaks
+##Peaks
 
-	a. Run this block of code. It will prompt you to enter a `delta` value between a given range (based on your dataset). 
+1. Run this block of code. It will prompt you to enter a `delta` value between a given range (based on your dataset). 
 
-	b. This will also launch a pop-up window with a plot of your data with the peaks over-layed as green triangles. Once you close the plot, a summary table will print.
+2. This will also launch a pop-up window with a plot of your data with the peaks over-layed as green triangles. Once you close the plot, a summary table will print.
 
-	c. If too many peaks are detected, rerun block with a bigger `delta`.
+3. If too many peaks are detected, rerun block with a bigger `delta`.
 
-	d. If too few peaks are detected, rerun block with a smaller `delta`.
+4. If too few peaks are detected, rerun block with a smaller `delta`.
 
-	e. If the green markers are not aligned with the wave, then the sample rate is probably not correct. Try reloading data with the correct sample rate. 
+5. If the green markers are not aligned with the wave, then the sample rate is probably not correct. Try reloading data with the correct sample rate. 
 
-		i. Advanced Users: in the free box at the end of the notebook, run `time[1]-time[0]` to check sampling rate. 
+	a. Advanced Users: in the free box at the end of the notebook, run `time[1]-time[0]` to check sampling rate. 
 
-9. Bursts
+##Bursts
 
-	a. Run this block of code. It will prompt you to enter a `threshold percent` value between a given range (based on your dataset). Ex) 1.0 is 100% of baseline
+1. Run this block of code. It will prompt you to enter a `threshold percent` value between a given range (based on your dataset). Ex) 1.0 is 100% of baseline
 
-	b. Enter the `minimum inter-event interval` in seconds. This value is the minimum distance two events can be from eachother. if two events are closer together than this limit, then they are combined into one event.
+2. Enter the `minimum inter-event interval` in seconds. This value is the minimum distance two events can be from eachother. if two events are closer together than this limit, then they are combined into one event.
 
-	c. This will automatically launch a plot of the results: burst start will be in yellow and burst end will be in magenta. the red horizontal line is the threshold set using `threshold percent`. The black horizontal line is the baseline value (See [Assumptions](https://github.com/aedobyns/SWAN/wiki/Assumptions) for more on this). Use this to adjust either setting to better detect event boundaries. You can save this plot using the save icon. Once you close the plot, a summary table will print.
+3. This will automatically launch a plot of the results: burst start will be in yellow and burst end will be in magenta. the red horizontal line is the threshold set using `threshold percent`. The black horizontal line is the baseline value (See [Assumptions](https://github.com/aedobyns/SWAN/wiki/Assumptions) for more on this). Use this to adjust either setting to better detect event boundaries. You can save this plot using the save icon. Once you close the plot, a summary table will print.
 
-	d. If the markers are not aligned with the wave, then the sample rate is probably not correct. Try reloading data with the correct sample rate. 
+4. If the markers are not aligned with the wave, then the sample rate is probably not correct. Try reloading data with the correct sample rate. 
 
-		i. Advanced Users: in the free box at the end of the notebook, run `time[1]-time[0]` to check sampling rate. 
+	a. Advanced Users: in the free box at the end of the notebook, run `time[1]-time[0]` to check sampling rate. 
 
-10. Burst Area
+##Burst Area
 
-	a. Run this block of code. It will take some time, since it is performing integrations.
+1. Run this block of code. It will take some time, since it is performing integrations.
 
-	a. Skip this step if you are in a hurry or don't need this value.
+2. Skip this step if you are in a hurry or don't need this value.
 
 #Save all files and settings
 
-11. Save
+##Save
 
-	a. Run this block of code. This will save all Results Tables, Results Summary Tables, gHRV compatible results files, and Settings. 
+1. Run this block of code. This will save all Results Tables, Results Summary Tables, gHRV compatible results files, and Settings. 
 
-	b. If you change settings and rerun your data, all files will be saved over EXCEPT Settings. The Settings file serves as your record of each 'run' of the data you do. it is labeled with the datetime stamp of when you saved the files.
+2. If you change settings and rerun your data, all files will be saved over EXCEPT Settings. The Settings file serves as your record of each 'run' of the data you do. it is labeled with the datetime stamp of when you saved the files.
 
 #Results Plots
 
-12. Poincare plots
+##Poincare plots
 
-	a. Run both or either blocks of code to see the poincare plots of `Total Cycle Time` or `R-R intervals`.
+1. Run both or either blocks of code to see the poincare plots of `Total Cycle Time` or `R-R intervals`.
 
-	b. Plots can be saved using the save icon in the plot pop-up.
+2. Plots can be saved using the save icon in the plot pop-up.
 
-	c. SD1 and SD2 are printed in the notebook. Note: these values are not saved in any data tables.
+3. SD1 and SD2 are printed in the notebook. Note: these values are not saved in any data tables.
 
-	c. Advanced Users: Any result can be run using this function. Simply call the name of the column from the `results_bursts` or `results_peaks` dataframes.
+	a. Advanced Users: Any result can be run using this function. Simply call the name of the column from the `results_bursts` or `results_peaks` dataframes.
 
-13. Line plots
+##Line plots
 
-	a. Run this block of code to generate a two panel graph of the raw wave and analyzed wave. the first 10 seconds are the automatic settings. You can pan and zoom as needed.
+1. Run this block of code to generate a two panel graph of the raw wave and analyzed wave. the first 10 seconds are the automatic settings. You can pan and zoom as needed.
 
-	b. Plots can be saved using the save icon in the plot pop-up.
+2. Plots can be saved using the save icon in the plot pop-up.
 
 #Advanced User option
 
