@@ -1,10 +1,12 @@
-## Requirements
+##Requirements
 
-enthought distribution of Canopy installed 
+Enthought distribution of Canopy installed : https://www.enthought.com/products/canopy/
+
 **or** 
-python and scipy, numpy, time, matplotlib, pandas, and datetime
 
-##optional modules
+python with scipy, numpy, time, matplotlib, pandas, and datetime modules. 
+
+##Optional modules
 
 pyEEG: http://pyeeg.sourceforge.net/
 
