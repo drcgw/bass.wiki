@@ -1,4 +1,4 @@
-## Requirements
+``## Requirements
 
 enthought distribution of Canopy installed 
 **or** 
@@ -7,6 +7,7 @@ python and scipy, numpy, time, matplotlib, pandas, and datetime
 ##optional modules
 
 pyEEG: http://pyeeg.sourceforge.net/
+
 gHRV: http://milegroup.github.io/ghrv/index.html
 
 ##Assumptions
@@ -14,7 +15,7 @@ gHRV: http://milegroup.github.io/ghrv/index.html
 This notebook assumes that your data is a text file (.txt) with two columns of data that are tab separated. It cannot currently handle other file types. 
 
 _advanced option_To change the delimiter, you can search for the line of code 
-<time, data = np.loadtxt(load_path, delimiter="\t", usecols=(0,1),  unpack=True)>
+`time, data = np.loadtxt(load_path, delimiter="\t", usecols=(0,1),  unpack=True)`
 and change your delimiter to one of your choosing.
 
 This notebook assumes that the units for time are in seconds and that the first 0.1 seconds of data are 'clean' baseline data. 
