@@ -34,7 +34,7 @@ follow the steps in order to analyze your data.
 
 	b. type “ipython notebook” -> Enter
 
-	c. the notebook should launch automatically in a web browser window. make sure that the window is not internet explorer (chrome is ideal). if the page doesn’t load, look for the line in the terminal window that reads: ‘The IPython Notebook is running at: http://###.#.#.#:8888/‘. You can copy and paste the address into the address bar of your web browser.
+	c. the notebook should launch automatically in a web browser window. make sure that the window is not internet explorer (chrome is ideal). if the page doesn’t load, look for the line in the terminal window that reads: `The IPython Notebook is running at: http://###.#.#.#:8888/‘`. You can copy and paste the address into the address bar of your web browser.
 
 	d. do not launch from Canopy! 
 
