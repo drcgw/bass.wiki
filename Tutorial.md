@@ -1,4 +1,4 @@
-``## Requirements
+## Requirements
 
 enthought distribution of Canopy installed 
 **or** 
@@ -14,7 +14,7 @@ gHRV: http://milegroup.github.io/ghrv/index.html
 
 This notebook assumes that your data is a text file (.txt) with two columns of data that are tab separated. It cannot currently handle other file types. 
 
-_advanced option_To change the delimiter, you can search for the line of code 
+__advanced option__To change the delimiter, you can search for the line of code 
 `time, data = np.loadtxt(load_path, delimiter="\t", usecols=(0,1),  unpack=True)`
 and change your delimiter to one of your choosing.
 
@@ -29,8 +29,13 @@ You want to name all of your files with the 'Sample Name' in the file name, in a
 follow the steps in order to analyze your data. 
 
 1. Open ipython notebook: 
+
 	a. open terminal window
+
 	b. type “ipython notebook” -> Enter
+
 	c. the notebook should launch automatically in a web browser window. make sure that the window is not internet explorer (chrome is ideal). if the page doesn’t load, look for the line in the terminal window that reads: ‘The IPython Notebook is running at: http://###.#.#.#:8888/‘. You can copy and paste the address into the address bar of your web browser.
+
 	d. do not launch from Canopy! 
+
 	e. Navigate through your folder tree to where you have saved the SWAN.ipynb file. Click on it to open it.
