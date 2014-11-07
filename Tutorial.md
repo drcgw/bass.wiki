@@ -14,7 +14,8 @@ Follow the steps in order to analyze your data. Check out [Requirements](https:/
 
 #Welcome to SWAN
 
-To run code blocks, click on the block then press the play button at the top of the page OR hit `Shift + Enter`. Blocks of code are identified here by the header above them. There are also helpful boxes that contain instructions imbedded in the notebook.
+To run code blocks, click on the block then press the play button at the top of the page OR hit `Shift + Enter`. You will not have to type directly in the code boxes. Instead, you will be prompted to type in boxes that appear after you run a block.
+Blocks of code are identified here by the header above them. There are also helpful boxes that contain instructions imbedded in the notebook.
 
 
 ##Initalize
@@ -24,7 +25,7 @@ To run code blocks, click on the block then press the play button at the top of 
 # Begin User Input
 ##Load
 
-1. Run this block of code.
+1. Run this block of code. You will be prompted to enter the loading information.
 
 2. Enter the full file path for the location of the data. This should start with a `/` and end with `.txt`
 
@@ -39,6 +40,8 @@ To run code blocks, click on the block then press the play button at the top of 
 ##Graph Data
 
 1. Run this block of code. This will launch a pop-up window with a plot of your raw data. You can save this plot by clicking on the save icon. You can also pan and zoom.
+
+2. For more information on how to use the interactive plot windows: http://matplotlib.org/users/navigation_toolbar.html 
 
 #Transform and Shift Data
 
