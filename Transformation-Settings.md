@@ -1,5 +1,7 @@
 Which settings to use for your transformation? There isn't an easy answer. Here are some settings that I have used in the past. This may be a good place for you to start.
 
+Remember, the purpose of transforming your data is to make nice, smooth events so the algorithms have an easier time of detecting them. 
+
 # ECG
 This data was sampled at 4k frames/second.
       
