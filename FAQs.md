@@ -9,16 +9,24 @@ http://ipython.org/videos.html
 
 ## Do I have to set the transformation settings every time?
 
-Yes. Sorry. Loading settings is a future feature. 
+No! You can now load from a previous SWAN settings file. You're welcome.  
 
 ## How do I pick the right settings for my data set?
 
-There isn't an easy answer to that. You will have to play a bit with them to see which ones you need. Your data might have some historical or research precedent that suggests a particular way to preprocess. Maybe your PI knows. Know that the goal of the transformations is to make the data's super structure flat and horizontal and smooth out any artifacts. the detection algorithms prefer nice, smooth waves.
+There isn't an easy answer to that. You will have to play a bit with them to see which ones you need. Your data might have some historical or research precedent that suggests a particular way to preprocess. Maybe your PI knows. Know that the goal of the transformations is to make the event you want to detect clearer than the background. 
 
 ## How do I clip out artifacts in my recordings?
 
 You have some weird artifacts in your data that you don't want to analyze. That's a bummer. SWAN doesn't have the ability to clip out artifacts at the moment. You will need to cut the data yourself in another piece of software and load each segment into SWAN. This is another future feature that I will write.
 
+##Something happened and there's an error message/no graphs work/general weirdness!
+
+Try clearing the outputs of all cells and re-running the initialization block before starting over. To do this from the drop-down menu: `Cell` > `All Output` > `Clear`
+
+If that doesn't work. Kill the kernel and relaunch.
+
+If that doesn't work, there may be a problem with your python packages or some Windows incompatibilities. Please send me a screenshot of your error message. 
+
 #HELP?! I'm stuck and NONE of the tutorials, FAQs, or videos answered my question.
 
-Email me. I'm sort of nice. And feedback is important. 
+Email me: aedobyns@gmail.com. I'm sort of nice. And feedback is important. 
