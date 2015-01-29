@@ -1,5 +1,8 @@
 Follow the steps in order to analyze your data. Check out [Requirements](https://github.com/aedobyns/SWAN/wiki/Requirements) to make sure your system can run this notebook.
 
+Click here to watch my video tutorial:
+[![Video Tutorial](http://img.youtube.com/vi/9ztWIjXN-3k/0.jpg)](http://www.youtube.com/watch?v=9ztWIjXN-3k)
+
 #Open ipython notebook: 
 
 1. Open a terminal window.
