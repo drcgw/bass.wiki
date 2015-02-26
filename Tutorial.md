@@ -34,9 +34,9 @@ Blocks of code are identified here by the header above them. There are also help
 
 3. Enter the full file path for the root folder of where all of your files will be saved. This should start with a `/`, but NOT end with one.
 
-4. Enter the Sample Name. This will be used to create a new folder (if one does not exist) where all of the outputs will be saved. All output files will also contain this handle as part of their file name.
+4. Enter the Unique Identifier for this file. This will be used to create a new folder (if one does not exist) where all of the outputs will be saved. All output files will also contain this handle as part of their file name.
 
-5. When the data is loaded, the notebook will print `Sample SAMPLE_NAME is ###.## seconds long`
+5. When the data is loaded, the notebook will print `Sample UNIQUE_IDENTIFIER is ###.## seconds long`
 
 ##Graph Data
 
@@ -45,6 +45,8 @@ Blocks of code are identified here by the header above them. There are also help
 2. For more information on how to use the interactive plot windows: http://matplotlib.org/users/navigation_toolbar.html 
 
 #Transform Data
+
+**WARNING** If you do not load a settings file OR enter your own settings, the analysis will not run. There are no defaults. This section is not optional.
 
 ##Load settings from a file
 
@@ -91,6 +93,8 @@ Blocks of code are identified here by the header above them. There are also help
 3. If you aren't satisfied with how your data looks, return to the Enter Settings block and change your parameters.
 
 #Set Baseline for Thresholding
+
+**WARNING** If you do not load a settings file OR enter your own settings, the analysis will not run. There are no defaults. This section is not optional.
 
 ##Choose either linear or rolling baseline
 
