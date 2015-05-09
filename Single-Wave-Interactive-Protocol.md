@@ -434,7 +434,12 @@ Raw power of interpolated bursts total cycle time from example file `rat34_ECG.t
 Settings used:
 
 ````
-
+Settings['PSD-Event']['hz'] = 4.0
+Settings['PSD-Event']['ULF'] = 0.03 
+Settings['PSD-Event']['VLF'] = 0.05 
+Settings['PSD-Event']['LF'] = 0.15 
+Settings['PSD-Event']['HF'] = 0.4 
+Settings['PSD-Event']['dx'] = 10
 ````
 
 ##Settings
