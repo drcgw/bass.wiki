@@ -453,7 +453,7 @@ event_type = 'Peaks'
 meas = 'Intervals'
 key = 'Mean1'
 scale = 'raw’
-	```
+```
 3. Run the block. The PSD graph will launch.
 
 4. The power in bands will print when the graph is closed. This table will be automatically saved in the output folder as out as a `FILENAME_PSD_Events.csv`, where file name is the name of the uploaded data file.
@@ -509,10 +509,10 @@ Histogram of Bursts Total Cycle Time from example file `rat34_ECG.txt`.
 0. This block require PyEEG to be in your folder with the notebook. It is not distributed in Canopy.
 
 1. This code has the preset values for M and R.
-
-`M = 2`  
-`R = 0.2*std(measurement)`
-
+````
+M = 2
+R = 0.2*std(measurement)
+````
 2. You can run this for time series data (any version) or any measurement. Note that this code can run slowly, especially for large files.
  
 ##Events
@@ -529,12 +529,12 @@ Histogram of Bursts Total Cycle Time from example file `rat34_ECG.txt`.
 ##Time Series
 
 1. Specify version of time series (‘original’, ‘trans’, ’shift’, or ‘rolling’), key, start time and end time (time is in seconds). In the single wave analysis, the default is ‘Mean1’ Ex:
-
+````
 	version = 'original' 
 	key = 'Mean1' 
 	start = 0 
 	end = 1
-
+````
 2. run the block. Entropy value is printed in the notebook. Not saved out automatically.
 
 Sample Entropy
@@ -542,10 +542,10 @@ Sample Entropy
 0. This block require PyEEG to be in your folder with the notebook. It is not distributed in Canopy.
 
 1. This code has the preset values for M and R.
-
-`M = 2`  
-`R = 0.2*std(measurement)`
-
+````
+M = 2
+R = 0.2*std(measurement)
+````
 2. You can run this for time series data (any version) or any measurement. Note that this code can run slowly, especially for large files.
  
 ##Events
@@ -560,12 +560,12 @@ Sample Entropy
 ##Time Series
 
 1. Specify version of time series (‘original’, ‘trans’, ’shift’, or ‘rolling’; depending on your thresholding settings), key, start time and end time (time is in seconds). In the single wave analysis, the default is ‘Mean1’ Ex:
-
+````
 	version = 'original' 
 	key = 'Mean1' 
 	start = 0 
 	end = 1
-
+````
 2. Run the block. Entropy value is printed in the notebook. Not saved out automatically.
 
 ##Blank Code Block
