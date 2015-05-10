@@ -30,3 +30,9 @@ If that doesn't work, there may be a problem with your python packages or some W
 #HELP?! I'm stuck and NONE of the tutorials, FAQs, or videos answered my question.
 
 Email me: aedobyns@gmail.com. I'm sort of nice. And feedback is important. 
+
+##Help Fund Us!
+
+Like our work? Help by donating.
+
+[Use PayPal, ID: drcgw@yahoo.com](https://www.paypal.com/us/webapps/mpp/send-money-online)
