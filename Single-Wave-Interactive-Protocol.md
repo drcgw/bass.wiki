@@ -380,7 +380,7 @@ For heart rate variability:
 2. Run this block of code to generate a two panel graph of the raw wave and analyzed wave. You can pan and zoom as needed. The x axis is shared, so all panning and zooming affects both subgraphs.
 
 3. Plots can be saved using the save icon in the plot pop-up.
-![line graph example](http://i.imgur.com/IXxoofh.png)
+![line graph example](http://i.imgur.com/G9lV5ht.png)
 Example of a results line graph with raw signal (top) and transformed signal with events detected (bottom) from example file `rat34_ECG.txt`,
 
 ##Autocorrelation
