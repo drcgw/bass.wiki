@@ -588,6 +588,6 @@ An updated video is coming soon.
 
 #Help support us!
 
-Please donate so we can keep working on this project:
+Like our work? Help by donating.
 
-**PAYPAL LINK**
+[Use PayPal, ID: drcgw@yahoo.com](https://www.paypal.com/us/webapps/mpp/send-money-online)
