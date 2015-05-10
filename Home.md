@@ -8,7 +8,7 @@ Contact:
 
 Click the link to the right to read the tutorial.
 
-##Help Keep us going
+##Help Fund Us!
 
 Like our work? Help by donating.
 
