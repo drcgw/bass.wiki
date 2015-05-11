@@ -577,10 +577,10 @@ R = 0.2*std(measurement)
 3. Best of Luck!
 
 4. For **help** on any function, you can type any function with these to pull up their documentation:
-
+````
     help(graph_ts)
     event_peakdet?
-
+````
 Click here to watch my archived video tutorial for SWAN, the precursor for BASS:
 [![Video Tutorial](http://img.youtube.com/vi/9ztWIjXN-3k/0.jpg)](http://www.youtube.com/watch?v=9ztWIjXN-3k)
 
